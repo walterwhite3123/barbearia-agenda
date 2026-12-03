@@ -2,7 +2,7 @@
 
 - cliente manda mensagem
 - bot responde: olá oque deseja ? 
-- bot mostra: Opções (agendar,horarios,serviços)
+- bot mostra: Opções (agendar,serviços)
 
 - cliente: escolhe servicos 
 - bot: mostra dicionario de serviços
